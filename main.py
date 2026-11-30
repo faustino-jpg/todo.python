@@ -57,6 +57,29 @@ def remover_tarefa(tarefas):
         removida = tarefas.pop(indice)
         print(f"Removida: {removida['texto']}")
 
+def editar_tarefa(tarefas):
+    indice = escolher_tarefa(tarefas)
+    if indice is None:
+        return
+    
+    tarefa = tarefas[indice]
+    print(f"Texto atual: {tarefa['texto']}")
+    novo = input("Novo texto (Enter para manter): ").strip()
+    if novo:
+        tarefa['texto'] = novo
+        print("Tarefa atualizada!")
+    else:
+        print("Nada foi alterado")
+    if tarefa['feita']:
+        print("Esta tarefa está marcada como feita.")
+        print("1. Manter como feita")
+        print("2. Desmarcar (voltar a por fazer)")
+        escolha = input("Escolhe uma opção: ")
+        if escolha == "2":
+            tarefa['feita'] = False
+            print("Tarefa desmarcada.")
+
+    print("Tarefa atualizada!")
 
 def main():
     tarefas = carregar_tarefas()
@@ -67,6 +90,7 @@ def main():
         print("2. Adicionar tarefa")
         print("3. Marcar como feita")
         print("4. Remover tarefa")
+        print("5. Editar tarefa")
         print("0. Sair")
         opcao = input("Escolhe uma opção: ")
 
@@ -78,6 +102,8 @@ def main():
             marcar_tarefa_feita(tarefas)
         elif opcao == "4":
             remover_tarefa(tarefas)
+        elif opcao == "5":
+            editar_tarefa(tarefas)
         elif opcao == "0":
             guardar_tarefas(tarefas)
             print("Até à próxima!")

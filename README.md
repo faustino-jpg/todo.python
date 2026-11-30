@@ -4,10 +4,11 @@ Este programa é um programa de terminal para geir tarefas, feito como meu prime
 
 ## Funcionalidades
 - Adicionar tarefas;
-- Ver a lista, com as concluídas marcas;
+- Ver a lista, com as concluídas marcadas;
 - Marcar tarefas como feitas;
 - Remover tarefas;
 - Guardar as tarefas num ficheiro JSON, para não se perderem;
+- Editar o texto de uma tarefa (e escolher se volta a ficar por fazer);
 
 ## Como usar
 1. Instala o Python 3
