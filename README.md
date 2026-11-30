@@ -1,6 +1,6 @@
 # Lista de Tarefas em Python
 
-Este programa é um programa de terminal para geir tarefas, feito como meu primeiro projeto em Python.
+Este programa é um programa de terminal para gerir tarefas, feito como meu primeiro projeto em Python.
 
 ## Funcionalidades
 - Adicionar tarefas;
